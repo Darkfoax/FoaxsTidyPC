@@ -1,5 +1,5 @@
 # FoaxsTidyPC
-Foax's Tidy Pc is an all-in-one maintenance tool for Windows 10 and 11, with a dark theme and your DFP logo as its icon.
+Foax's Tidy Pc is an all-in-one maintenance tool for Windows 10 and 11.
 
 The Uninstaller tab lists your programs with icons and a search box. After uninstalling one, it shows leftover files, folders, shortcuts and registry keys for you to delete, and a Microsoft apps sub-tab does the same job for Microsoft's apps.
 The Registry cleaner tab finds entries that point to files that no longer exist. It backs up each one before removing it.
